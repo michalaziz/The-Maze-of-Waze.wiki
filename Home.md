@@ -17,6 +17,7 @@ This project based on Third project "Maze of Waze".
 
 # gameClient classes:
 
-** MyGameGUI:** This class has functions that are used by both the manual class and the auto class. In addition, it contains the manual game in which robot movement is performed by pressing the user on a node.
+** MyGameGUI:** This class has functions that are used by both the manual class and the auto class. 
+In addition, it contains the manual game in which robot movement is performed by pressing the user on a node.
 
 **Auto_Game:** This class is an automatic class, the robot's movement is carried out by an algorithm that causes the robot to choose an edge with a fruit on it.
