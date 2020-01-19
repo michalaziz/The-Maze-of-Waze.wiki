@@ -24,3 +24,4 @@ In addition, it contains the manual game in which robot movement is performed by
 **Auto_Game:** This class is an automatic class, the robot's movement is carried out by an algorithm that causes the robot 
 to choose an edge with a fruit on it.
 
+**KML_Logger:** 
