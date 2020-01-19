@@ -4,7 +4,7 @@ In this class we created an automatic game, which means that the robots move wit
 The displacement is done by an algorithm that causes the robot to choose an edge with a fruit on it.
 
 
-**The fruit consists of the fields:**
+**The fruit consists of the field:**
 
 * public MyGameGUI my_game_gui;
 
@@ -16,5 +16,5 @@ in case the robot is on a node, the next destination is chosen by the the functi
 * **public int nextNode(Robot roby, DGraph g, List<Fruit> gmF)-** the function gets Dgraph ,robot and list of fruits of the node that the robot will placed on it.
 * **public void addRobotAuto(List<Fruit> f)-** his function add robots to the graph. This function placed the robot next to the first fruits that found in the graph.
 
-
+**Getters/Setters of each of this fields.**
 
