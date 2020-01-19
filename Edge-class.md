@@ -1,6 +1,6 @@
 Edge class represents the set of operations applicable on a directional edge(src,dest) in a directional weighted graph.
 
-# The class include this methods:
+** The class include this methods:**
 
 **public int getSrc() -** the id of the source node of this edge.
 
