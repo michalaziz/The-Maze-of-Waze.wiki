@@ -13,5 +13,5 @@ This class represents a Fruit that could be fruit or banana.
 
 **private boolean visit-** if the fruit eaten.
 
-Getters/Setters of each of this fields.
+**Getters/Setters of each of this fields.**
 
