@@ -2,7 +2,7 @@ Node class represent the set of operations applicable on a node (vertex) in a di
 
 Later in the project we will see how using this class we can create a graph.
 
-**# The class include this methods:**
+** The class include this methods:**
 
 **public int getKey() -** return the key (id) associated with this node.
 
