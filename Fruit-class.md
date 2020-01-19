@@ -2,6 +2,7 @@
 # Fruit
 
 This class represents a Fruit that could be fruit or banana.
+
 **The fruit consists of the fields:**
 
 private double value- value of the fruit.
