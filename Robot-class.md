@@ -1,7 +1,6 @@
 # Robot 
 
 This class represents a Robot that Moving along the esges of the graph. The moving is done by the user's choice - manual 
-
 or automatic. 
 
 Further details can be found in each department.
@@ -23,4 +22,4 @@ Further details can be found in each department.
 
 **private List<node_data> toNextNode-** list of node that represent the shortest path distance between two nodes.
 
-Getters/Setters of each of this fields.
+**Getters/Setters of each of this fields.**
