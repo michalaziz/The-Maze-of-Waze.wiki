@@ -19,10 +19,8 @@ in case the robot is on a node, the next destination is chosen by the the functi
 **Getters/Setters of each of this fields.**
 
 **Results for the 24 auto scenarios-**
-  
-game 0 : 188        
-***
-         game 13 : 367
+        
+game 0 : 188                 game 13 : 367
 game 1 : 766                 game 14 : 125
 game 2 : 300                 game 15 : 483
 game 3 : 1041                game 16 : 256
@@ -35,4 +33,4 @@ game 9 : 636                 game 22 : 248
 game 10: 235                 game 23 : 851
 game 11: 2382
 game 12: 79
-***
+* * 
